@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <group
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_Cozinha"
+            android:icon="@drawable/ic_house"
+            android:title="Lazer"/>
+
+        <item
+            android:id="@+id/nav_Carro"
+            android:icon="@drawable/icjogos"
+            android:title="Buscar"/>
+
+        <item
+            android:id="@+id/nav_Limpeza"
+            android:icon="@drawable/ic_limpeza"
+            android:title="Limpeza"/>
+
+        <item
+            android:id="@+id/nav_pets"
+            android:icon="@drawable/ic_kitchen"
+            android:title="Cozinha"/>
+
+        <item
+            android:id="@+id/nav_jardimplantas"
+            android:icon="@drawable/icjogos"
+            android:title="Jogos"/>
+
+        <item
+            android:id="@+id/nav_automotivo"
+            android:icon="@drawable/icautomotivo"
+            android:title="Carro"/>
+
+    </group>
+
+</menu>
